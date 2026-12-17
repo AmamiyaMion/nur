@@ -1,7 +1,10 @@
 {
   "builds":
     {
-      "exclude": ["packages.aarch64-linux.cnijfilter2"],
+      "exclude": [
+        "packages.aarch64-linux.cnijfilter2",
+        "packages.aarch64-linux.keeper-password-manager",
+      ],
       "include": ["packages.x86_64-linux.*", "packages.aarch64-linux.*"],
     },
 }
